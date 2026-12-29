@@ -1,0 +1,237 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>回线 · 旧衣的下一程</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px system-ui,'Microsoft YaHei',sans-serif;color:#193d32;background:#f7f5ed;--ink:#193d32;--paper:#fffef9;--seam:#d5d6c8;--accent:#bd4f2d}
+main{max-width:1430px;margin:auto;padding:0 clamp(18px,4.25vw,80px) 30px}
+h1,h2,h3,p{margin:0}button,input{font:inherit;accent-color:var(--ink);color:inherit}button{cursor:pointer;border:1px solid transparent;background:transparent;font-weight:600;padding:9px 14px;border-radius:5px;line-height:1.3}button:hover{background:#e6e9df}button[aria-pressed=true],button.solid{background:var(--ink);color:#fff}
+button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #bf6a24;outline-offset:3px}
+.row,header,.brand,.actions,.seasons,.item,.kicker,.group{display:flex;align-items:center;gap:12px}header,.row,.item{justify-content:space-between}
+header{padding:20px 0;border-bottom:1px solid #bdc4b5}.brand{font-size:22px;letter-spacing:2px}.brand span{font:600 11px/1.35 Georgia;letter-spacing:1.5px;border-left:1px solid #aead9c;padding-left:14px}.actions{gap:8px}.actions button{font-size:13px;border-color:#b0bcad;display:flex;align-items:center;gap:6px}
+.kicker{color:#9e3d22;font-size:12px;font-weight:bold;letter-spacing:2px}.kicker:before{content:'';display:inline-block;width:34px;border-top:2px solid}
+.intro{display:flex;align-items:end;justify-content:space-between;gap:25px;margin:32px 0 25px}
+h1{font:800 clamp(36px,3.9vw,59px)/1.3 'SimSun','Noto Serif CJK SC',serif;letter-spacing:.02em;margin:8px 0}
+p{color:#50665b;line-height:1.7}.seasons{gap:3px;padding:4px;border-radius:7px;background:#e7e9dd;flex-shrink:0}.seasons button{padding:9px 17px;font-size:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 306px;gap:21px}
+article,aside,.audit{border:1px solid var(--seam);border-radius:13px;background:var(--paper);min-width:0}
+.title{padding:18px 23px 13px;border-bottom:1px dashed var(--seam)}
+.title h2{font-size:17px}.title small{font-size:12px;font-weight:500;color:#62736b}#motion{background:#efeee6;color:var(--ink);font-size:12px;border:1px solid transparent;padding:7px 10px}#motion:hover{border-color:#708779}
+#loom{width:100%;display:block;overflow:visible}.chart{padding:0 17px}.node{cursor:pointer}.node:focus-visible{outline:none}.node:focus-visible .hit,.node:hover .hit{stroke-width:2;stroke:#8d988a;stroke-dasharray:4 3}.route{cursor:pointer;transition:opacity .22s}.route:hover{filter:brightness(.89)}.stitch{stroke-dasharray:4 10;animation:weave 3s linear infinite;pointer-events:none}.frozen .stitch{animation-play-state:paused}@keyframes weave{to{stroke-dashoffset:-56}}
+.caption{padding:14px 23px;border-top:1px dashed var(--seam);min-height:76px}.caption h3{font-size:15px;line-height:1.6}.caption p{font-size:13px}.caption button{flex-shrink:0;font-size:13px;border-color:var(--seam);padding:7px 10px}
+aside{padding:20px 22px;display:flex;flex-direction:column;gap:18px}h2{font-size:18px}aside .row button{font-size:13px;padding:6px;color:#526857}
+small,summary{color:#526857}.primary{background:#e2ecdc;border-radius:8px;padding:16px 17px;position:relative;overflow:hidden}
+.primary svg{position:absolute;right:-21px;bottom:-14px;opacity:.23;pointer-events:none}
+.primary strong{font:600 47px/1.18 Georgia;letter-spacing:-1.5px;display:block;margin:3px 0}.primary small{font-size:12px;color:#305746}
+.control b{font-size:14px}.control output{font-weight:700;font-feature-settings:'tnum'}input[type=range]{width:100%;margin:12px 0 0;cursor:pointer}.control p{font-size:12px;margin-top:3px}
+#amounts{display:grid;gap:4px;border-top:1px dashed var(--seam);padding-top:13px}.item{padding:6px 5px;font-size:13px;text-align:left;font-weight:500;justify-content:flex-start;gap:8px}.item i{height:10px;width:10px;border-radius:50%;flex-shrink:0;background:var(--tone)}.item em{margin-left:auto;font:600 14px Consolas,monospace}.item[aria-pressed=true]{background:#edf1e7;color:var(--ink)}
+.audit{margin-top:20px;padding:17px 23px}.audit summary{cursor:pointer;font-size:14px;font-weight:bold}.audit section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:38px;padding:23px 0 7px}
+.audit p{font-size:14px}.audit h3{margin:11px 0 5px;font-size:15px}table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--seam);padding:10px 3px;text-align:right}td:first-child,th:first-child{text-align:left}.foot{font-size:12px;flex-wrap:wrap;margin:20px auto;color:#586e61}.foot b{color:#174732}
+#notice{font-size:12px;text-align:right}#notice:empty{display:none}.hidden{display:none!important}
+@media(max-width:1140px){.grid{grid-template-columns:minmax(0,1fr) 256px;gap:12px}main{padding:0 3vw 26px}aside{padding:15px;gap:13px}.chart{padding:0 9px}.primary strong{font-size:39px}.seasons button{padding:8px 12px}article{display:flex;flex-direction:column}.chart{margin:auto 0}}
+@media(max-width:940px){.grid{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:16px 25px}aside>.row{grid-column:1/-1}.primary{grid-row:2/4}.control{grid-column:2}#amounts{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:4px 26px}.intro{flex-wrap:wrap;gap:14px;margin:23px 0 17px}.audit section{display:block}header{padding:15px 0}.audit{padding:15px}.brand span{display:none}}
+@media(max-width:580px){main{padding:0 3.8vw 15px}h1{font-size:35px}.intro{margin:18px 0 13px}.intro p{font-size:13px}header{padding:10px 0}.brand{font-size:19px;gap:5px}.brand svg{width:31px}.seasons{width:100%}.seasons button{flex:1;padding:8px 0}.title{padding:12px 10px}.title h2{font-size:15px}.title small,.wide{display:none}.caption{padding:12px 10px;min-height:106px;align-items:start}.caption h3{font-size:14px}.caption button{padding:6px 7px}.actions button{font-size:12px;padding:7px 9px}.chart{padding:0 4px}aside{gap:14px;display:flex;align-items:stretch}.primary{padding:13px}.control input{margin-top:6px}#amounts{gap:5px;grid-template-columns:1fr 1fr}.item{font-size:12px;display:grid;grid-template-columns:14px auto;gap:4px}.item em{grid-column:2;margin:0}.audit table{font-size:12px}.kicker{font-size:11px}.foot{gap:8px}.primary strong{font-size:37px}.row{gap:8px}}
+@media(prefers-reduced-motion:reduce){.route{transition:none}}
+.trace{display:flex;gap:13px;align-items:center;padding:12px 23px;border-top:1px solid #e8e8de;color:#365144;font-size:13px}.trace select{max-width:100%;flex:1;min-width:0;line-height:1.4;background:#fbfaf3;border:1px solid #d0d6c9;border-radius:5px;padding:8px;color:#193d32;font:inherit}.trace select:focus-visible{outline:3px solid #bf6a24}button:disabled{opacity:.6;cursor:auto}.route:focus-visible{outline:none;opacity:1}.route:focus-visible path:not(.stitch){stroke:#91471a;stroke-width:1.6;vector-effect:non-scaling-stroke}
+@media(max-width:580px){.trace{padding:10px 11px;gap:6px;display:grid;grid-template-columns:minmax(0,1fr)}.trace select{width:100%}.caption{min-height:91px}.caption h3{line-height:1.45}}
+.unit{display:none}@media(max-width:580px){.unit{display:inline;font-weight:500;font-size:13px}.title small{display:none}}
+</style>
+<main><header><div class=brand><svg width="40" height="34" viewBox="0 0 40 34" fill="none" stroke="#193d32" stroke-width="3"><path d="M2 26V11C2 0 17 0 17 11V23A5 5 0 0 0 27 23V9M38 8V23C38 34 23 34 23 23V11A5 5 0 0 0 13 11V25" /><path d="M7 25V9M33 25V9" stroke="#b94b29"/></svg><b>回线</b><span>THE SECOND<br>THREAD</span></div>
+<div class=actions><button id=svgout>↓ <span class=wide>保存</span> SVG</button><button id=csvout class=solid>↓ <span class=wide>导出</span> CSV</button></div></header>
+<div id=notice role=status></div>
+<div class=intro><div><div class=kicker>材料观察　/　01</div><h1>旧衣的下一程</h1><p>一吨旧衣里，有多少能再次穿上身？</p></div><div class=seasons id=seasons aria-label="样本季度"></div></div>
+<div class=grid>
+<article>
+<div class="title row"><h2>衣物流向 <span class="unit">· kg</span><small>　带宽代表重量，单位为千克</small></h2><button id=motion></button></div>
+<div class=chart><svg id=loom xmlns="http://www.w3.org/2000/svg" aria-label="旧衣回收桑基图，可选择节点和路径" role=group></svg></div>
+<div class="row caption"><div aria-live=polite><h3 id=focusname></h3><p id=explain></p></div><button id=clear>全部流向</button></div>
+<label class=trace for=linepick>按完整路径查找<select id=linepick aria-label="按完整路径查找"></select></label></article>
+<aside><div class=row><h2>改变去向</h2><button id=restore>恢复原值 ↺</button></div>
+<div class=primary><svg width="124" height="135" viewBox="0 0 125 135" fill="none" stroke="#356e4b" stroke-width="1.9"><g transform="rotate(-18 63 70)"><path d="M23 29h79l-7 12H30zM30 41v52l-7 12h79l-7-12V41M30 93h65M32 47 94 59M32 53 94 65M32 59 94 71M32 65 94 77M32 71 94 83M33 77 94 89M38 42 94 53M66 29V15M60 29V15M63 105v12M60 117h6M26 103Q-6 117 15 125T67 119"/></g></svg>
+<small>再穿占比 · 含修补</small><strong id=wear></strong><small id=change></small></div>
+<label class=control for=repair><div class=row><b>修补成功率</b><output id=rval></output></div><input id=repair aria-label="修补成功率" type=range min=0 max=100 step=5><p>修补失败的衣物将进入拆纤环节。</p></label>
+<label class=control for=fiber><div class=row><b>纤维回收率</b><output id=fval></output></div><input id=fiber aria-label="纤维回收率" type=range min=0 max=100 step=5><p>按可拆纤总重计算，含修补失败量。</p></label>
+<div id=amounts></div></aside></div>
+<details class=audit><summary>核对原始重量、分配公式与逐项差额</summary><section><div><h3 id=rawlabel></h3><div id=raw></div><h3>每千克只计一次</h3><p>可直接穿用的衣物全部再穿。可修补衣物先按修补成功率分流，剩余部分与仅可拆纤衣物一道，按纤维回收率计算产出。未回收的部分计为未利用。图中显示的是完整路径，没有把修补失败量再次相加。</p></div>
+<div><h3>本季试算与原值比较 · kg</h3><div id=diff></div><p id=check></p><p>计算按万分之一千克的整数执行。节点标注最多保留两位小数，单条路径保留至多四位。选中路径的描线只辅助定位，宽度不计入重量。节点与合计、正负差额均以绝对值四舍五入，分项相加可能有末位差异。CSV 包含每条路径的原始精度，包括输入为零的组合。</p></div></section></details>
+<footer class="row foot"><span id=source></span><b>模拟数据　/　不用于行业预测</b></footer></main>
+<script id="data" type="application/json">{"title":"旧衣的下一程","units":"kg","districts":["社区回收箱","门店回收","仓库余料"],"grades":["可直接穿用","可修补","仅可拆纤"],"ends":["直接再穿","修补再穿","再生纤维","未利用"],"colors":["#19775e","#ad5935","#596ab7","#877e6c"],"lots":[{"name":"春季","mass":[[180,170,170],[150,100,50],[0,60,120]]},{"name":"夏季","mass":[[234,123,113],[198,111,51],[0,39,131]]},{"name":"秋季","mass":[[187,197,181],[149,84,77],[0,55,70]]},{"name":"冬季","mass":[[91,253,211],[96,104,88],[0,62,95]]}],"baseline":[70,80],"steps":5,"source":"本图为教学用途的虚构数据。每个季度独立抽取一千千克，不代表行业平均水平。"}</script>
+<script>
+const $=id=>document.getElementById(id),src=JSON.parse($('data').textContent),ns='http://www.w3.org/2000/svg',svg=$('loom')
+let season=0,r=70,f=80,sel=null,halt=matchMedia('(prefers-reduced-motion: reduce)').matches,view,compact=false
+const T=10000000,D=[src.districts,src.grades,src.ends]
+function calculate(q,r,f){
+ const mass=src.lots[q].mass,paths=[],sums=[[0,0,0],[0,0,0],[0,0,0,0]]
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){
+  const raw=mass[i][j],p=j===0?[10000,0,0,0]:j===1?[0,r*100,(100-r)*f,(100-r)*(100-f)]:[0,0,f*100,(100-f)*100]
+  for(let k=0;k<4;k++){
+   const a=[i,j,k],m=raw*p[k]
+   paths.push({a,m,key:a.join(''),raw})
+   a.forEach((v,c)=>sums[c][v]+=m)
+  }
+ }
+ if(sums.some(s=>s.reduce((a,v)=>a+v,0)!==T))throw Error('质量不守恒')
+ return {q,r,f,paths,sums}
+}
+function num(m,d=2){return (+((Math.sign(m)*Math.round(Math.abs(m)/10**(4-d))/10**d).toFixed(d))).toString()}
+function percent(m,base=T){return (Math.round(m*10000/base)/100).toString()+'%'}
+function delta(v,d=2){return (v>0?'+':'')+num(v,d)}
+function S(tag,attr={},parent=svg,txt){
+ let n=document.createElementNS(ns,tag)
+ for(let k in attr)n.setAttribute(k,attr[k])
+ if(txt!==undefined)n.textContent=txt
+ parent.append(n);return n
+}
+function choose(key){sel=sel===key?null:key;render(view)}
+function fresh(){
+ const v=calculate(season,r,f)
+ if(sel&&sel.length===3&&!v.paths.some(o=>o.key===sel&&o.m))sel=null
+ view=v
+ render(v)
+}
+function related(path){return sel===null||sel.length===3&&path.key===sel||sel.length===2&&path.a[Number(sel[0])]===Number(sel[1])}
+function table(rows){return '<table>'+rows.map((row,i)=>'<tr>'+row.map((x,j)=>i&&j?'<td>'+x+'</td>':'<th scope="'+(i?'row':'col')+'">'+x+'</th>').join('')+'</tr>').join('')+'</table>'}
+function info(v){
+ $('rval').textContent=r+'%';$('fval').textContent=f+'%';$('repair').setAttribute('aria-valuetext',r+'%');$('fiber').setAttribute('aria-valuetext',f+'%')
+ const base=calculate(season,...src.baseline),z=v.sums[2],orig=base.sums[2],gain=z[1]-orig[1]
+ $('wear').textContent=percent(z[0]+z[1])
+ $('change').textContent=gain?'较原值'+(gain>0?'增加 ':'减少 ')+num(Math.abs(gain))+' kg':'与本季原值相同'
+ $('rawlabel').textContent=src.lots[season].name+'入库样本 · kg'
+ $('raw').innerHTML=table([['来源','直接','可修','拆纤','合计'],...src.lots[season].mass.map((m,i)=>[D[0][i],...m,num(v.sums[0][i])]),['总计',...v.sums[1].map(a=>num(a)),1000]])
+ $('diff').innerHTML=table([['去向','原值','试算','差额'],...z.map((m,i)=>[D[2][i],num(orig[i]),num(m),delta(m-orig[i])]),['总计',1000,1000,0]])
+ $('check').textContent='核对通过 · 入库 1000 kg，四项去向 '+num(z.reduce((a,m)=>a+m,0))+' kg，差额 0 kg。'
+ Array.from($('amounts').children).forEach((el,i)=>{
+  el.querySelector('em').textContent=num(z[i])+' kg';el.setAttribute('aria-pressed',sel==='2'+i)})
+ Array.from($('seasons').children).forEach((e,i)=>e.setAttribute('aria-pressed',season===i))
+ const opts=$('linepick')
+ opts.replaceChildren(new Option('全部路径',''))
+ for(const p of v.paths.filter(a=>a.m)){
+  opts.add(new Option(p.a.map((t,c)=>D[c][t]).join(' → '),p.key))
+ }
+ if(sel&&sel.length===3)opts.value=sel
+ if(sel&&sel.length===2)opts.options[0].textContent='当前正在查看节点，选择一条路径'
+ const paths=v.paths.filter(o=>o.m>0&&related(o)),m=paths.reduce((a,b)=>a+b.m,0)
+ const name=sel===null?'全部来源':sel.length===2?D[sel[0]][sel[1]]:sel.split('').map((x,c)=>D[c][x]).join(' → ')
+ $('focusname').textContent=name+'　'+num(m,sel&&sel.length===3?4:2)+' kg'
+ $('explain').textContent=sel===null?'带越宽，重量越大。选择任意节点或色带，追踪它从哪里来，又去了哪里。':!m?'当前试算没有流向此处的衣物。':sel.length===2?'占整批 '+percent(m)+'，涉及 '+paths.length+' 条路径。点色带可再细看来源。':'占整批 '+percent(m)+'，占这个来源的 '+percent(m,v.sums[0][sel[0]])+'。'
+ $('clear').disabled=sel===null
+}
+function render(v){
+ const old=svg.contains(document.activeElement)?document.activeElement.dataset.key:null
+ compact=svg.clientWidth<590
+ const W=compact?434:860,H=compact?532:475,top=compact?63:70,ink='#193d32',height=compact?285:258,scale=height/T,
+ axis=compact?[93,176,258,341]:[139,371,489,721],ln=compact?4:6,
+ mat=compact?18:15,secondary=compact?17:14,positions=[[],[],[]]
+ svg.replaceChildren();svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('font-family','system-ui, Microsoft YaHei, sans-serif')
+ const text=(x,y,body,size=14,col=ink,anch='middle',g=svg,bold=500)=>S('text',{x,y,fill:col,'font-size':size,'font-weight':bold,'text-anchor':anch},g,body)
+ S('title',{},svg,src.title+' · '+src.lots[season].name+' · 修补 '+r+'% · 纤维 '+f+'%')
+ const bg=S('rect',{width:W,height:H,fill:'#fffef9'})
+ const defs=S('defs')
+ for(const [i,c]of src.colors.entries()){
+  const id='dye'+i,grad=S('linearGradient',{id,x1:0,y1:0,x2:1,y2:0},defs)
+  for(const [a,b] of [[0,.41],[.52,.74],[1,.94]])S('stop',{offset:a,'stop-color':c,'stop-opacity':b},grad)
+ }
+ const headers=['回收来源','分拣结果','最终去向']
+ for(let c=0;c<3;c++){
+  const sums=v.sums[c],center=[axis[0]/2,W/2,W-axis[0]/2][c]
+  
+  const floor=compact?49:45
+  let base=sums.map(a=>Math.max(floor,a*scale))
+  const gap=(H-top-24-base.reduce((a,b)=>a+b,0))/(sums.length-1)
+  const extra=Math.min(0,gap-5)
+  const fit=extra<0?(H-top-24-5*(sums.length-1))/(H-top-24-gap*(sums.length-1)):1
+  let y=top
+  text(center,30,headers[c],compact?18:15,'#52675c','middle',svg,650)
+  S('path',{d:'M'+(center-26)+' 43h52',stroke:'#a9b5a5','stroke-dasharray':'3 3'})
+  for(let i=0;i<sums.length;i++){
+   const h=sums[i]*scale,hh=base[i]*fit
+   positions[c].push({y:y+(hh-h)*.5,h,center:y+hh*.5,meta:c+''+i})
+   y+=hh+Math.max(5,gap)
+  }
+ }
+ const paths=v.paths.filter(o=>o.m>0)
+ for(let c=0;c<3;c++){
+  for(let i=0;i<v.sums[c].length;i++){
+   const picks=paths.filter(o=>o.a[c]===i)
+   const key=o=>c===0?o.a[1]*10+o.a[2]:c===1?o.a[0]*10+o.a[2]:o.a[1]*10+o.a[0]
+   picks.sort((a,b)=>key(a)-key(b))
+   let cursor=positions[c][i].y
+   for(let p of picks){p['y'+c]=cursor;cursor+=p.m*scale}
+  }
+ }
+ function bez(x0,y0,x1,y1){let x=(x0+x1)/2;return 'C'+x+','+y0+' '+x+','+y1+' '+x1+','+y1}
+ function segment(x,y,u,z,h){return 'M'+x+','+y+bez(x,y,u,z)+'v'+h+bez(u,z+h,x,y+h)+'Z'}
+ function activate(group,key){
+  group.addEventListener('click',()=>choose(key))
+  group.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();choose(key)}}
+ }
+ const routes=S('g'),guide=S('g',{'aria-hidden':'true','pointer-events':'none'})
+ for(const p of paths){
+  const [x,y,z,u]=axis,h=p.m*scale,k=p.a[2],on=related(p)
+  const title=p.a.map((t,c)=>D[c][t]).join(' → ')+' · '+num(p.m,4)+' kg'
+  let g=S('g',{class:'route',opacity:on?1:.11,'data-key':p.key,role:'button',tabindex:0,'aria-label':title,'aria-pressed':sel===p.key},routes)
+  S('title',{},g,title)
+  for(const [l,a,q,d]of [[x,p.y0,y,p.y1],[z,p.y1,u,p.y2]]){
+   S('path',{d:segment(l,a,q,d,h),fill:'url(#dye'+k+')',stroke:'#fffef9','stroke-width':Math.min(.68,h*.08)},g)
+   if(sel===p.key){
+    const trail='M'+l+','+(a+h/2)+bez(l,a+h/2,q,d+h/2)
+    S('path',{d:trail,class:'track',fill:'none',stroke:src.colors[k],'vector-effect':'non-scaling-stroke','stroke-width':2.3},guide)
+    S('path',{d:trail,fill:'none',stroke:'#fffef9','vector-effect':'non-scaling-stroke','stroke-opacity':.92,'stroke-width':1.1,class:'stitch'},guide)
+   }else if(h>4&&on)S('path',{d:'M'+l+','+(a+h/2)+bez(l,a+h/2,q,d+h/2),fill:'none',stroke:'#fffef9','stroke-opacity':.58,'stroke-width':1.25,class:'stitch'},g)
+  }
+  activate(g,p.key)
+ }
+ for(let c=0;c<3;c++)for(let [i,b]of positions[c].entries()){
+  const x0=[0,axis[1],axis[3]][c],x1=[axis[0],axis[2],W][c],m=(x0+x1)/2,
+  label=D[c][i],n=v.sums[c][i],selected=sel===b.meta,col=c===2?src.colors[i]:ink
+  let g=S('g',{class:'node',tabindex:0,role:'button','aria-label':label+' '+num(n,4)+' kg','aria-pressed':selected,'data-key':b.meta})
+  S('rect',{x:x0+1,y:b.center-21.5,width:x1-x0-2,height:43,rx:6,fill:selected?'#efefe4':'#fffef9',stroke:selected?col:'transparent',class:'hit'},g)
+  const bars=c===0?[x1-ln]:c===1?[x0,x1-ln]:[x0]
+  for(let x of bars)S('rect',{x,y:b.y,width:ln,height:Math.max(.6,b.h),rx:1,fill:col},g)
+  const lbl=compact?([['社区','门店','余料'],['直接用','待修补','拆纤类'],['直接再穿','修补再穿','再生纤维','未利用']][c][i]):label
+  text(m,b.center-(compact?3:4),lbl,mat,col,'middle',g,650)
+  text(m,b.center+(compact?16:15),num(n),secondary,'#3d5148','middle',g,550)
+  activate(g,b.meta)
+ }
+ info(v)
+ if(old){const el=svg.querySelector('[data-key="'+old+'"]');if(el)el.focus({preventScroll:true})}
+}
+function save(data,type,ext){
+ const link=document.createElement('a'),obj=new Blob(['\uFEFF',data],{type})
+ link.href=URL.createObjectURL(obj);link.download='thread-'+(season+1)+'-R'+r+'-F'+f+'.'+ext
+ link.click();$('notice').textContent='已生成 '+link.download+' · 仅保存在本机'
+ setTimeout(()=>URL.revokeObjectURL(link.href),1800)
+}
+$('csvout').onclick=()=>{
+ let rows=[['sample','source','grade','destination','repair_pct','fiber_pct','mass_kg','in_selection']]
+ for(const p of view.paths){rows.push([src.lots[season].name,...p.a.map((i,c)=>D[c][i]),r,f,(p.m/10000).toFixed(4),related(p)?1:0])}
+ save(rows.map(a=>a.join(',')).join('\r\n'),'text/csv;charset=utf-8','csv')
+}
+$('svgout').onclick=()=>{
+ const copy=svg.cloneNode(true)
+ const [x,y,w,h]=copy.getAttribute('viewBox').split(' ').map(Number)
+ copy.setAttribute('width',w);copy.setAttribute('height',h+95)
+ copy.setAttribute('viewBox','0 -44 '+w+' '+(h+95))
+ copy.querySelectorAll('.stitch').forEach(el=>el.remove())
+ copy.querySelectorAll('[tabindex]').forEach(el=>{el.removeAttribute('tabindex');el.removeAttribute('role')})
+ S('rect',{x:0,y:-44,width:w,height:44,fill:'#193d32'},copy)
+ S('text',{x:12,y:-16,fill:'#fffef9','font-size':compact?13:16},copy,src.title+'　'+src.lots[season].name+'　修补 '+r+'%　回收 '+f+'%　·　模拟 kg')
+ S('rect',{x:0,y:h,width:w,height:51,fill:'#f0f1e9'},copy)
+ S('text',{x:13,y:h+30,fill:'#193d32','font-size':compact?13:15},copy,$('focusname').textContent)
+ save(new XMLSerializer().serializeToString(copy),'image/svg+xml;charset=utf-8','svg')
+}
+$('linepick').onchange=e=>{sel=e.target.value||null;fresh()}
+function running(){svg.classList.toggle('frozen',halt);$('motion').textContent=halt?'▷ 播放流线':'Ⅱ 暂停流线';$('motion').setAttribute('aria-label',halt?'播放流线':'暂停流线')}
+$('motion').onclick=()=>{halt=!halt;running()}
+function reset(){[r,f]=src.baseline;$('repair').value=r;$('fiber').value=f;sel=null;fresh()}
+$('clear').onclick=()=>{sel=null;fresh()};$('restore').onclick=reset
+$('repair').oninput=e=>{r=+e.target.value;fresh()}
+$('fiber').oninput=e=>{f=+e.target.value;fresh()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){sel=null;fresh()}})
+for(let [i,o]of src.lots.entries()){
+ const b=document.createElement('button');b.textContent=o.name;b.onclick=()=>{season=i;fresh()};$('seasons').append(b)
+}
+for(let [i,name]of src.ends.entries()){
+ const b=document.createElement('button');b.className='item';b.innerHTML='<i style="--tone:'+src.colors[i]+'"></i>'+name+'<em></em>';b.onclick=()=>choose('2'+i);$('amounts').append(b)
+}
+$('source').textContent=src.source
+running();reset()
+new ResizeObserver(()=>{if((svg.clientWidth<590)!==compact)render(view)}).observe(svg)
+</script></html>
